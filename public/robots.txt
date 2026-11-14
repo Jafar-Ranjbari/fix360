@@ -1,0 +1,10 @@
+ User-agent: *
+Allow: /
+
+# برای Next.js این مسیرها باید قابل دسترسی باشند
+Allow: /_next/static/
+Allow: /_next/image/
+
+# ⚠️ اصلاح مهم:
+# Next.js فایل sitemap.js را به طور خودکار به صورت XML در مسیر sitemap.xml ارائه می‌دهد.
+Sitemap: https://www.emdadkhodromaragheh.ir/sitemap.xml

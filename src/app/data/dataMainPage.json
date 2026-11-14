@@ -1,0 +1,139 @@
+{
+  "serviceName": "Hinauspalvelu",
+  "offers": [
+    "Hinauspalvelu Helsinki",
+    "Auton hinauspalvelu Helsinki",
+    "Hinauspalvelu Helsinki hinta"
+  ],
+  "meta": {
+    "targetKeywords": [
+      "Hinauspalvelu Helsinki",
+      "Hinauspalvelu Helsinki hinta",
+      "Auton hinauspalvelu Helsinki",
+      "Halvin hinaus Helsinki",
+      "Hinauspalvelu hinta"
+    ],
+    "totalComments": 8,
+    "totalFaq": 10
+  },
+  "comments": [
+    {
+      "id": 1,
+      "name": "Otto Salmi",
+      "rating": 5,
+      "date": "2026-09-03",
+      "text": "Akku tyhjeni Kalasatamassa aamuruuhkassa. Kuljettaja osasi paikalle ilman turhia kysymyksiä ja auto käynnistyi viidessä minuutissa."
+    },
+    {
+      "id": 2,
+      "name": "Noora Eloranta",
+      "rating": 5,
+      "date": "2026-08-21",
+      "text": "Rengas hajosi Lauttasaaren sillan jälkeen. Sain ilmoituksen saapumisajasta ja renkaanvaihto tehtiin siististi reunakaistalle."
+    },
+    {
+      "id": 3,
+      "name": "Ville Rantanen",
+      "rating": 4,
+      "date": "2026-08-08",
+      "text": "Automaattivaihteinen auto vietiin Töölöstä korjaamolle lavalla. Hinta kerrottiin heti, eikä lisäkuluja tullut perille päästyä."
+    },
+    {
+      "id": 4,
+      "name": "Aino Peltola",
+      "rating": 5,
+      "date": "2026-07-19",
+      "text": "Puolenyön jälkeen Pasila — jarrut pitivät ääntä enkä uskaltanut ajaa. Hinaus tuli reilusti alle puolessa tunnissa."
+    },
+    {
+      "id": 5,
+      "name": "Elias Niemi",
+      "rating": 5,
+      "date": "2026-07-02",
+      "text": "Vertasin muutamaa firmää Herttoniemessä. FIX360 antoi selkeimmän tarjouksen ja auto oli korjaamolla ennen kuin ehdin stressata."
+    },
+    {
+      "id": 6,
+      "name": "Helmi Jokinen",
+      "rating": 4,
+      "date": "2026-06-14",
+      "text": "Kampissa oven lukko jumitti pakkasella. Avaus ja lyhyt tarkastus hoidettiin paikan päällä, ei tarvinnut hinausa."
+    },
+    {
+      "id": 7,
+      "name": "Onni Laitinen",
+      "rating": 5,
+      "date": "2026-05-28",
+      "text": "Vuosaaresta tarvittiin lavakuljetus. Kuski suojasi renkaat huolellisesti ja piti yhteyttä koko matkan ajan."
+    },
+    {
+      "id": 8,
+      "name": "Saara Heino",
+      "rating": 5,
+      "date": "2026-05-09",
+      "text": "Kalliossa polttoaine loppui. Kanisteri tuli nopeasti ja sain jatkettua matkaa ilman hinaussopimusta."
+    }
+  ],
+  "faqItems": [
+    {
+      "id": 1,
+      "question": "Katatteko kaikki Helsingin kaupunginosat?",
+      "answer": "Kyllä. Päivystämme muun muassa Helsinki Keskustassa, Kampissa, Kalliossa, Töölössä, Pasilassa, Lauttasaarella, Kalasatamassa, Malmilla, Herttoniemessä ja Vuosaaressa.",
+      "keywords": "palvelualueet Helsinki"
+    },
+    {
+      "id": 2,
+      "question": "Milloin hinaus on tarpeen eikä mobiilikorjaus riitä?",
+      "answer": "Jos auto ei liiku turvallisesti — esimerkiksi akselivaurio, lukkiutunut vaihteisto tai kolarivaurio — suosittelemme lavakuljetusta. Pienet viat kuten tyhjä akku hoidetaan usein paikan päällä.",
+      "keywords": "milloin hinaus"
+    },
+    {
+      "id": 3,
+      "question": "Voinko saada hinnan ennen kuin autoa aletaan siirtää?",
+      "answer": "Kyllä. Kerrot sijainnin ja ajoneuvotyypin, saat kiinteän arvion ennen lähtöä. Emme lisää yllätyksiä matkan varrella ilman suostumustasi.",
+      "keywords": "hinauspalvelu Helsinki hinta"
+    },
+    {
+      "id": 4,
+      "question": "Kuinka kauan saapuminen kestää keskustasta Vuosaareen?",
+      "answer": "Keskusta–Kamppi–Kallio yleensä 15–25 min. Malmi, Herttoniemi ja Vuosaari tyypillisesti 20–35 min liikenteestä riippuen.",
+      "keywords": "saapumisaika Helsinki"
+    },
+    {
+      "id": 5,
+      "question": "Sopiiko lavakuljetus nelivetoiselle tai automaatille?",
+      "answer": "Kyllä. Auton hinauspalvelu Helsinki -sivullamme kuvaamme lavakuljetuksen, joka suojaa vaihteistoa paremmin kuin ketjuhinaus.",
+      "keywords": "Auton hinauspalvelu Helsinki"
+    },
+    {
+      "id": 6,
+      "question": "Miten vältän ylihinnoittelun hakiessani halvinta hinausa?",
+      "answer": "Varmista että hinta sisältää lähtömaksun, kilometrit ja mahdollisen yölisän. FIX360 ilmoittaa nämä etukäteen — katso myös Halvin hinaus Helsinki.",
+      "keywords": "Halvin hinaus Helsinki"
+    },
+    {
+      "id": 7,
+      "question": "Mitä hinauspalvelu hinta sisältää käytännössä?",
+      "answer": "Perushintaan kuuluu saapuminen, kiinnitys ja siirto sovittuun osoitteeseen. Erilliset nostot, odotusaika tai pitkä matka hinnoitellaan avoimesti ennen työtä.",
+      "keywords": "Hinauspalvelu hinta"
+    },
+    {
+      "id": 8,
+      "question": "Toimitteko pyhinä ja yöllä Kalasatamassa?",
+      "answer": "Kyllä, 24/7. Yö- ja pyhäaikaan voi olla pieni lisä, joka kerrotaan tarjouksessa ennen tilausta.",
+      "keywords": "hinaus 24/7"
+    },
+    {
+      "id": 9,
+      "question": "Voiko auton viedä suoraan valitsemaani korjaamoon?",
+      "answer": "Voi. Kerro kohde tilauksen yhteydessä — esimerkiksi Töölö, Pasila tai Vuosaari — niin kuljetamme sovittuun osoitteeseen.",
+      "keywords": "kuljetus korjaamolle"
+    },
+    {
+      "id": 10,
+      "question": "Mitä teen odottaessani apua Kampissa tai Kalliossa?",
+      "answer": "Kytke hätävilkut, siirry turvalliseen paikkaan jalkakäytävän reunaan ja odota ilmoitusta saapumisesta. Älä jätä autoa ajokaistalle ilman valvontaa.",
+      "keywords": "hätäohjeet Helsinki"
+    }
+  ]
+}

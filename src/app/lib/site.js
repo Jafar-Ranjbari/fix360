@@ -1,0 +1,21 @@
+// Central brand & locale — FIX360 Helsinki
+export const SITE = {
+  name: 'FIX360',
+  legalName: 'FIX360 Oy',
+  siteTitle: 'Hinauspalvelu Helsinki',
+  tagline: 'Hinauspalvelu Helsinki 24/7',
+  phone: '',
+  phoneDisplay: '',
+  email: 'info@fix360.com',
+  url: process.env.NEXT_PUBLIC_BASE_URL || 'https://www.fix360.com',
+  locale: 'fi_FI',
+  lang: 'fi',
+  dir: 'ltr',
+  country: 'FI',
+  countryName: 'Suomi',
+  primaryCity: 'Helsinki',
+  primaryRegion: 'Uusimaa',
+  address: 'Helsinki',
+  lat: '60.1699',
+  lng: '24.9384',
+};
