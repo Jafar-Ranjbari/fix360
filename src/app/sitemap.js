@@ -1,7 +1,7 @@
 import { SITE } from './lib/site';
 import { seoPages } from './data/seoPages';
 import { areaPages, areaHref } from './data/areaPages';
-import { ALL_STATIC_SERVICE_PATHS } from './data/allServicePaths';
+import { HELSINKI_SERVICE_PATHS } from './data/allServicePaths';
 
 const STATIC_LASTMOD = new Date().toISOString().split('T')[0];
 
@@ -23,6 +23,7 @@ export default function sitemap() {
     entry('/contact', { changeFrequency: 'monthly', priority: 0.7 }),
   ];
 
+  // Helsinki SEO-palvelut
   const seoServiceRoutes = seoPages.map((p) =>
     entry(p.href, {
       changeFrequency: 'weekly',
@@ -30,16 +31,18 @@ export default function sitemap() {
     })
   );
 
+  // Varmista kaikki Helsinki-palvelupolut (jos jokin puuttuu seoPagesista)
   const seoHrefs = new Set(seoPages.map((p) => p.href));
-  const extraServiceRoutes = ALL_STATIC_SERVICE_PATHS.filter(
+  const extraHelsinkiRoutes = HELSINKI_SERVICE_PATHS.filter(
     (path) => !seoHrefs.has(path)
   ).map((path) =>
     entry(path, {
       changeFrequency: 'weekly',
-      priority: 0.75,
+      priority: 0.9,
     })
   );
 
+  // Helsinki-alueet
   const areaRoutes = areaPages.map((a) =>
     entry(areaHref(a.slug), {
       changeFrequency: 'weekly',
@@ -51,9 +54,13 @@ export default function sitemap() {
   for (const route of [
     ...staticRoutes,
     ...seoServiceRoutes,
-    ...extraServiceRoutes,
+    ...extraHelsinkiRoutes,
     ...areaRoutes,
   ]) {
+    // Älä sisällytä Maragheh / Iran -reittejä
+    if (/maragheh|emdad|jeraghil|yedak|saipa|bonab|hashtrood|miyaneh|bostan|tabriz|sarcham/i.test(route.url)) {
+      continue;
+    }
     byUrl.set(route.url, route);
   }
 
