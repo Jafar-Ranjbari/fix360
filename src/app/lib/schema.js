@@ -90,7 +90,7 @@ export function buildSchema({
         '@type': 'WebPage',
         '@id': `${pageUrl}#webpage`,
         url: pageUrl,
-        name: `${serviceName} ${BUSINESS.addressLocality} | FIX360 24/7`,
+        name: `${serviceName} ${BUSINESS.addressLocality} | Wrench24 24/7`,
         isPartOf: { '@id': `${BASE_URL}#website` },
         about: { '@id': `${BASE_URL}#business` },
         inLanguage: 'fi',

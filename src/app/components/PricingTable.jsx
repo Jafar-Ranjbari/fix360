@@ -8,7 +8,7 @@ export default function PricingTable({ city = SITE.primaryCity }) {
     <div className="max-w-7xl mx-auto px-4" dir="ltr">
       <div className="bg-yellow-50 border-l-4 border-yellow-500 p-4 mb-6 rounded">
         <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-center mb-3 sm:mb-4 leading-snug">
-          FIX360-hinnasto
+          Wrench24-hinnasto
         </h2>
         <p className="text-xs sm:text-sm text-gray-700 text-center sm:text-left">
           Hinnat ovat suuntaa-antavia ja riippuvat ajoneuvosta sekä olosuhteista.

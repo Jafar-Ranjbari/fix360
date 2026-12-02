@@ -12,13 +12,13 @@ export default function RequestForm({
     <section
       className="w-full max-w-7xl mx-auto px-4 py-8 md:py-12 text-left"
       dir="ltr"
-      aria-label="Yhteydenotto FIX360"
+      aria-label="Yhteydenotto Wrench24"
     >
       <div className="grid grid-cols-1 lg:grid-cols-12 gap-8 items-start">
         <div className="lg:col-span-7 space-y-6">
           <div className="space-y-2 border-l-4 border-amber-500 pl-3">
             <h2 className="text-2xl md:text-3xl font-bold text-slate-900">
-              Yhteys FIX360-keskukseen
+              Yhteys Wrench24-keskukseen
             </h2>
             <p className="text-sm md:text-base text-slate-600 leading-relaxed max-w-2xl">
               Nopea 24/7-palvelu kuljettajille {cityName}ssa ja lähialueilla.
@@ -31,7 +31,7 @@ export default function RequestForm({
               <div>
                 <h4 className="text-sm font-bold text-slate-900">Osoite</h4>
                 <p className="text-sm text-slate-600 mt-1">{SITE.address}</p>
-                <span className="text-[10px] text-amber-600">www.fix360.com</span>
+                <span className="text-[10px] text-amber-600">www.wrench24.com</span>
               </div>
             </div>
 
@@ -65,7 +65,7 @@ export default function RequestForm({
 
           <div className="bg-amber-50 border border-amber-200 rounded-2xl p-4 text-sm text-slate-700 leading-relaxed">
             <span className="font-bold text-amber-700">Huom:</span>{' '}
-            FIX360 tarjoaa hinauksen, lavakuljetuksen, akkuavun, rengaspalvelun
+            Wrench24 tarjoaa hinauksen, lavakuljetuksen, akkuavun, rengaspalvelun
             ja polttoaineavun {cityName}ssa.
             {serviceOptions.length > 0 && (
               <span> Palvelut: {serviceOptions.join(', ')}.</span>

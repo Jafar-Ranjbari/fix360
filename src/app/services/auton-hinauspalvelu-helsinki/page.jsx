@@ -11,7 +11,7 @@ export const metadata = {
     'Auton hinauspalvelu Helsinki',
     'autonkuljetus Helsinki',
     'lavakuljetus Helsinki',
-    'FIX360',
+    'Wrench24',
   ],
   alternates: { canonical: `${SITE.url}${page.href}` },
   openGraph: {

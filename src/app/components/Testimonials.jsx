@@ -4,7 +4,7 @@ import { SITE } from '../lib/site';
 export default function Testimonials({
   comments = [],
   cityName = SITE.primaryCity,
-  serviceName = 'FIX360',
+  serviceName = 'Wrench24',
 }) {
   const formatText = (text) => {
     if (!text) return '';
@@ -71,7 +71,7 @@ export default function Testimonials({
                       <div className="flex items-center justify-between mb-3">
                         <div className="flex items-center gap-2">
                           <span className="bg-blue-600 text-white text-[10px] font-bold px-2 py-0.5 rounded">
-                            FIX360-vastaus
+                            Wrench24-vastaus
                           </span>
                           <p className="font-bold text-blue-900 text-sm">{reply.name}</p>
                         </div>

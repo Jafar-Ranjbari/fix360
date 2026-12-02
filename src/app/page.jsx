@@ -27,7 +27,7 @@ import EmergencyCTA from "./components/EmergencyCTA";
 const service = {
   name: 'Hinauspalvelu Helsinki',
   slug: 'hinauspalvelu-helsinki',
-  title: 'Hinauspalvelu Helsinki | FIX360',
+  title: 'Hinauspalvelu Helsinki | Wrench24',
   heroImg: '/images/fix360-hero-banner.webp',
   ogImg: '/images/fix360-hero-banner.webp',
   offers: [
@@ -40,7 +40,7 @@ const service = {
 export const metadata = {
   title: service.title,
   description:
-    'Hinauspalvelu Helsinki — FIX360. Nopea hinaus 24/7 Kampissa, Kalliossa, Pasilassa, Itäkeskuksessa, Espoossa ja Vantaalla. Selkeä hinta.',
+    'Hinauspalvelu Helsinki — Wrench24. Nopea hinaus 24/7 Kampissa, Kalliossa, Pasilassa, Itäkeskuksessa, Espoossa ja Vantaalla. Selkeä hinta.',
   keywords: [
     'Hinauspalvelu Helsinki',
     'Hinauspalvelu Helsinki hinta',
@@ -54,7 +54,7 @@ export const metadata = {
   openGraph: {
     title: service.title,
     description:
-      'Hinauspalvelu Helsinki 24/7 — FIX360. Nopea apu koko pääkaupunkiseudulla.',
+      'Hinauspalvelu Helsinki 24/7 — Wrench24. Nopea apu koko pääkaupunkiseudulla.',
     images: [{ url: `${SITE.url}${service.ogImg}` }],
     locale: SITE.locale,
     type: 'website',
@@ -161,7 +161,7 @@ export default function HomePage() {
         <BeforeAfter city={SITE.primaryCity} />
         <ArrivalTime city={SITE.primaryCity} />
         <ServiceComparison city={SITE.primaryCity} />
-        <TrustSection city={SITE.primaryCity} serviceName="FIX360" />
+        <TrustSection city={SITE.primaryCity} serviceName="Wrench24" />
         <StatisticsSection city={SITE.primaryCity} />
         <RecentJobs city={SITE.primaryCity} />
         <RequestForm

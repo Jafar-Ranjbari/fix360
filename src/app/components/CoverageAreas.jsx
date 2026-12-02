@@ -22,7 +22,7 @@ const CoverageAreas = () => {
       <div className="max-w-7xl mx-auto px-4">
         <div className="text-center mb-10">
           <h2 className="text-2xl md:text-3xl font-bold text-slate-900 mb-3">
-            FIX360-palvelualueet Suomessa
+            Wrench24-palvelualueet Suomessa
           </h2>
           <p className="text-slate-600 max-w-2xl mx-auto">
             Nopea tiepalvelu Helsingissä, Uudellamaalla ja tärkeimmissä kaupungeissa ympäri Suomea.

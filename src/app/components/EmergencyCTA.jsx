@@ -10,7 +10,7 @@ export default function EmergencyCTA({
     <section
       className="w-full max-w-7xl mx-auto px-4 py-8 md:py-12"
       dir="ltr"
-      aria-label="FIX360 yhteystiedot"
+      aria-label="Wrench24 yhteystiedot"
     >
       <div className="bg-gradient-to-br from-amber-500 to-amber-600 rounded-3xl p-6 md:p-10 text-slate-950 text-left space-y-6 relative overflow-hidden shadow-xl shadow-amber-500/20">
         <div className="absolute inset-0 opacity-10 bg-[radial-gradient(#000000_1px,transparent_1px)] [background-size:20px_20px]" />
@@ -25,7 +25,7 @@ export default function EmergencyCTA({
               Tarvitsetko {service}a heti{city ? ` ${city}ssa` : ''}?
             </h2>
             <p className="text-sm md:text-base text-slate-900 leading-relaxed font-medium">
-              FIX360-tiimit ovat valmiina ympäri vuorokauden. Löydät meidät osoitteesta {SITE.address}.
+              Wrench24-tiimit ovat valmiina ympäri vuorokauden. Löydät meidät osoitteesta {SITE.address}.
             </p>
           </div>
 

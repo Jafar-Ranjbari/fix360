@@ -6,12 +6,12 @@ export const areaPages = [
     slug: 'helsinki-keskusta',
     name: 'Helsinki Keskusta',
     keyword: 'Hinauspalvelu Helsinki Keskusta',
-    title: 'Hinauspalvelu Helsinki Keskusta | FIX360 24/7',
+    title: 'Hinauspalvelu Helsinki Keskusta | Wrench24 24/7',
     h1: 'Hinauspalvelu Helsinki Keskusta — nopea apu 24/7',
     description:
-      'Hinauspalvelu Helsinki Keskustassa. Nopea hinaus, lavakuljetus ja akkuapu ydinkeskustassa. FIX360 24/7.',
+      'Hinauspalvelu Helsinki Keskustassa. Nopea hinaus, lavakuljetus ja akkuapu ydinkeskustassa. Wrench24 24/7.',
     intro:
-      'Helsinki Keskusta on tiheää liikennettä ja kapeita katuja. FIX360 tuntee keskustan reitit ja saapuu usein 15–25 minuutissa. Hinaus, lavakuljetus ja starttiapu ilman turhaa odottelua.',
+      'Helsinki Keskusta on tiheää liikennettä ja kapeita katuja. Wrench24 tuntee keskustan reitit ja saapuu usein 15–25 minuutissa. Hinaus, lavakuljetus ja starttiapu ilman turhaa odottelua.',
     distance: '5–10',
     duration: '15–25 min',
     priceFrom: '69',
@@ -54,12 +54,12 @@ export const areaPages = [
     slug: 'kamppi',
     name: 'Kamppi',
     keyword: 'Hinauspalvelu Kamppi',
-    title: 'Hinauspalvelu Kamppi Helsinki | FIX360',
+    title: 'Hinauspalvelu Kamppi Helsinki | Wrench24',
     h1: 'Hinauspalvelu Kamppi — Helsinki 24/7',
     description:
-      'Hinauspalvelu Kampissa Helsingissä. Nopea apu Kampin keskuksen, Fredan ja Bulevardin alueella. FIX360.',
+      'Hinauspalvelu Kampissa Helsingissä. Nopea apu Kampin keskuksen, Fredan ja Bulevardin alueella. Wrench24.',
     intro:
-      'Kamppi on yksi Helsingin vilkkaimmista alueista. FIX360 tarjoaa hinauspalvelua Kampissa ympäri vuorokauden — bussiterminaalin, kauppakeskuksen ja asuinalueiden läheisyydessä.',
+      'Kamppi on yksi Helsingin vilkkaimmista alueista. Wrench24 tarjoaa hinauspalvelua Kampissa ympäri vuorokauden — bussiterminaalin, kauppakeskuksen ja asuinalueiden läheisyydessä.',
     distance: '5–12',
     duration: '15–25 min',
     priceFrom: '69',
@@ -102,12 +102,12 @@ export const areaPages = [
     slug: 'kallio',
     name: 'Kallio',
     keyword: 'Hinauspalvelu Kallio',
-    title: 'Hinauspalvelu Kallio Helsinki | FIX360',
+    title: 'Hinauspalvelu Kallio Helsinki | Wrench24',
     h1: 'Hinauspalvelu Kallio — nopea hinaus 24/7',
     description:
-      'Hinauspalvelu Kalliossa. Sörnäinen, Harju ja ympäröivät kadut. FIX360 hinaus Helsinki.',
+      'Hinauspalvelu Kalliossa. Sörnäinen, Harju ja ympäröivät kadut. Wrench24 hinaus Helsinki.',
     intro:
-      'Kallion kapeat kadut vaativat paikallistuntemusta. FIX360 hoitaa hinauksen ja lavakuljetuksen Kalliossa turvallisesti — myös iltaisin ja viikonloppuisin.',
+      'Kallion kapeat kadut vaativat paikallistuntemusta. Wrench24 hoitaa hinauksen ja lavakuljetuksen Kalliossa turvallisesti — myös iltaisin ja viikonloppuisin.',
     distance: '6–12',
     duration: '15–25 min',
     priceFrom: '69',
@@ -150,10 +150,10 @@ export const areaPages = [
     slug: 'toolo',
     name: 'Töölö',
     keyword: 'Hinauspalvelu Töölö',
-    title: 'Hinauspalvelu Töölö Helsinki | FIX360',
+    title: 'Hinauspalvelu Töölö Helsinki | Wrench24',
     h1: 'Hinauspalvelu Töölö — Helsinki 24/7',
     description:
-      'Hinauspalvelu Töölössä. Etu-Töölö, Taka-Töölö ja Mannerheimintie. FIX360 hinaus.',
+      'Hinauspalvelu Töölössä. Etu-Töölö, Taka-Töölö ja Mannerheimintie. Wrench24 hinaus.',
     intro:
       'Töölössä palvelemme sekä asuinkatuja että Mannerheimintien varsia. Automaattivaihteiset autot kuljetetaan tarvittaessa lavalla — turvallisesti ja selkeällä hinnalla.',
     distance: '6–14',
@@ -198,12 +198,12 @@ export const areaPages = [
     slug: 'pasila',
     name: 'Pasila',
     keyword: 'Hinauspalvelu Pasila',
-    title: 'Hinauspalvelu Pasila Helsinki | FIX360',
+    title: 'Hinauspalvelu Pasila Helsinki | Wrench24',
     h1: 'Hinauspalvelu Pasila — nopea apu 24/7',
     description:
-      'Hinauspalvelu Pasilassa. Tripla, ratapiha ja toimistoalueet. FIX360 Helsinki.',
+      'Hinauspalvelu Pasilassa. Tripla, ratapiha ja toimistoalueet. Wrench24 Helsinki.',
     intro:
-      'Pasila on liikenteen solmukohta. FIX360 tarjoaa hinauspalvelua Triplan ympäristössä, toimistokaduilla ja asuinalueilla — päivällä ja yöllä.',
+      'Pasila on liikenteen solmukohta. Wrench24 tarjoaa hinauspalvelua Triplan ympäristössä, toimistokaduilla ja asuinalueilla — päivällä ja yöllä.',
     distance: '7–15',
     duration: '15–30 min',
     priceFrom: '72',
@@ -246,12 +246,12 @@ export const areaPages = [
     slug: 'lauttasaari',
     name: 'Lauttasaari',
     keyword: 'Hinauspalvelu Lauttasaari',
-    title: 'Hinauspalvelu Lauttasaari | FIX360 Helsinki',
+    title: 'Hinauspalvelu Lauttasaari | Wrench24 Helsinki',
     h1: 'Hinauspalvelu Lauttasaari — 24/7',
     description:
-      'Hinauspalvelu Lauttasaarella. Silta, Katajaharju ja asuinalueet. FIX360.',
+      'Hinauspalvelu Lauttasaarella. Silta, Katajaharju ja asuinalueet. Wrench24.',
     intro:
-      'Lauttasaari vaatii usein nopeaa reagointia sillan ja asuinalueiden välillä. FIX360 hoitaa hinauksen ja renkaanvaihdon saarella turvallisesti.',
+      'Lauttasaari vaatii usein nopeaa reagointia sillan ja asuinalueiden välillä. Wrench24 hoitaa hinauksen ja renkaanvaihdon saarella turvallisesti.',
     distance: '8–16',
     duration: '20–35 min',
     priceFrom: '75',
@@ -294,12 +294,12 @@ export const areaPages = [
     slug: 'kalasatama',
     name: 'Kalasatama',
     keyword: 'Hinauspalvelu Kalasatama',
-    title: 'Hinauspalvelu Kalasatama Helsinki | FIX360',
+    title: 'Hinauspalvelu Kalasatama Helsinki | Wrench24',
     h1: 'Hinauspalvelu Kalasatama — nopea apu',
     description:
-      'Hinauspalvelu Kalasatamassa. Redi, tornitalot ja rantareitit. FIX360 Helsinki.',
+      'Hinauspalvelu Kalasatamassa. Redi, tornitalot ja rantareitit. Wrench24 Helsinki.',
     intro:
-      'Kalasatama kasvaa nopeasti. FIX360 tuntee Redin ympäristön ja uudet asuinkadut — hinaus ja starttiapu ilman turhaa etsintää.',
+      'Kalasatama kasvaa nopeasti. Wrench24 tuntee Redin ympäristön ja uudet asuinkadut — hinaus ja starttiapu ilman turhaa etsintää.',
     distance: '7–14',
     duration: '15–30 min',
     priceFrom: '72',
@@ -342,10 +342,10 @@ export const areaPages = [
     slug: 'malmi',
     name: 'Malmi',
     keyword: 'Hinauspalvelu Malmi',
-    title: 'Hinauspalvelu Malmi Helsinki | FIX360',
+    title: 'Hinauspalvelu Malmi Helsinki | Wrench24',
     h1: 'Hinauspalvelu Malmi — Helsinki 24/7',
     description:
-      'Hinauspalvelu Malmilla. Malmin asema, lentokenttäalue ja koillinen Helsinki. FIX360.',
+      'Hinauspalvelu Malmilla. Malmin asema, lentokenttäalue ja koillinen Helsinki. Wrench24.',
     intro:
       'Malmi ja koillinen Helsinki kuuluvat päivystykseemme. Hinauspalvelu Malmilla on nopea vaihtoehto sekä kaupunkikaduilla että isommilla väylillä.',
     distance: '10–18',
@@ -390,19 +390,19 @@ export const areaPages = [
     slug: 'herttoniemi',
     name: 'Herttoniemi',
     keyword: 'Hinauspalvelu Herttoniemi',
-    title: 'Hinauspalvelu Herttoniemi | FIX360 Helsinki',
+    title: 'Hinauspalvelu Herttoniemi | Wrench24 Helsinki',
     h1: 'Hinauspalvelu Herttoniemi — 24/7',
     description:
-      'Hinauspalvelu Herttoniemessä. Metro, yritysalue ja asuinalueet. FIX360.',
+      'Hinauspalvelu Herttoniemessä. Metro, yritysalue ja asuinalueet. Wrench24.',
     intro:
-      'Herttoniemi yhdistää asuinalueet ja yrityskadut. FIX360 tarjoaa hinauspalvelua Herttoniemessä selkeällä hinnalla — vertailun arvoinen vaihtoehto.',
+      'Herttoniemi yhdistää asuinalueet ja yrityskadut. Wrench24 tarjoaa hinauspalvelua Herttoniemessä selkeällä hinnalla — vertailun arvoinen vaihtoehto.',
     distance: '9–16',
     duration: '20–35 min',
     priceFrom: '75',
     landmarks: ['Herttoniemen metro', 'Länsi-Herttoniemi', 'Roihuvuori', 'Itäväylä'],
     faqItems: [
       {
-        question: 'Onko FIX360 edullinen vaihtoehto Herttoniemessä?',
+        question: 'Onko Wrench24 edullinen vaihtoehto Herttoniemessä?',
         answer:
           'Annamme hinnan etukäteen ilman piilokuluja. Katso myös Halvin hinaus Helsinki -sivumme.',
       },
@@ -423,7 +423,7 @@ export const areaPages = [
         name: 'Elias Niemi',
         rating: 5,
         date: '2026-07-02',
-        text: 'Vertasin firmoja Herttoniemessä. FIX360 antoi selkeimmän tarjouksen.',
+        text: 'Vertasin firmoja Herttoniemessä. Wrench24 antoi selkeimmän tarjouksen.',
       },
       {
         id: 2,
@@ -438,12 +438,12 @@ export const areaPages = [
     slug: 'vuosaari',
     name: 'Vuosaari',
     keyword: 'Hinauspalvelu Vuosaari',
-    title: 'Hinauspalvelu Vuosaari Helsinki | FIX360',
+    title: 'Hinauspalvelu Vuosaari Helsinki | Wrench24',
     h1: 'Hinauspalvelu Vuosaari — nopea hinaus 24/7',
     description:
-      'Hinauspalvelu Vuosaaressa. Satama, metro ja asuinalueet. FIX360 Helsinki.',
+      'Hinauspalvelu Vuosaaressa. Satama, metro ja asuinalueet. Wrench24 Helsinki.',
     intro:
-      'Vuosaari on itäisin päivystysalueemme Helsingissä. FIX360 hoitaa hinauksen ja lavakuljetuksen Vuosaaressa — sataman ja asuinalueiden välillä.',
+      'Vuosaari on itäisin päivystysalueemme Helsingissä. Wrench24 hoitaa hinauksen ja lavakuljetuksen Vuosaaressa — sataman ja asuinalueiden välillä.',
     distance: '12–20',
     duration: '20–35 min',
     priceFrom: '79',

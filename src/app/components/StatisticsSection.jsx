@@ -155,7 +155,7 @@ export default function StatisticsSection({ city = SITE.primaryCity }) {
     <section
       className="w-full max-w-7xl mx-auto px-4 py-8 md:py-12 text-left"
       dir="ltr"
-      aria-label={`FIX360-tilastot ${city}`}
+      aria-label={`Wrench24-tilastot ${city}`}
     >
       <div className="bg-gradient-to-br from-slate-50 to-white border border-slate-200 rounded-3xl p-4 sm:p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow duration-300 overflow-hidden">
         <div className="flex flex-col md:flex-row md:items-center justify-between gap-3 sm:gap-4 border-l-4 border-amber-500 pl-3">
@@ -165,7 +165,7 @@ export default function StatisticsSection({ city = SITE.primaryCity }) {
             </div>
             <div className="min-w-0">
               <h2 className="text-lg sm:text-2xl md:text-3xl font-bold text-slate-900 leading-snug">
-                FIX360-tilastot — {city}
+                Wrench24-tilastot — {city}
               </h2>
               <p className="text-xs sm:text-sm md:text-base text-slate-600 mt-1 leading-relaxed max-w-2xl">
                 Kuukausittainen suorituskyky {city}ssa ja ympäristössä osoittaa nopeuden ja laadun:
@@ -217,7 +217,7 @@ export default function StatisticsSection({ city = SITE.primaryCity }) {
         <div className="mt-6 pt-4 border-t border-slate-200 flex flex-wrap items-center justify-between gap-3 text-xs text-slate-500">
           <span>Osoite: {SITE.address}</span>
           <span className="bg-amber-50 text-amber-700 px-3 py-1 rounded-full font-bold">
-            www.fix360.com
+            www.wrench24.com
           </span>
         </div>
       </div>

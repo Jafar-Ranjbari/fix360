@@ -15,7 +15,7 @@ export default function HeroSection({ city = SITE.primaryCity }) {
       <div className="relative w-full h-[260px] sm:h-[380px] md:h-[520px] lg:h-[640px]">
         <Image
           src="/images/fix360-hero-banner.webp"
-          alt="Hinauspalvelu Helsinki — FIX360"
+          alt="Hinauspalvelu Helsinki — Wrench24"
           fill
           priority
           sizes="100vw"
@@ -25,7 +25,7 @@ export default function HeroSection({ city = SITE.primaryCity }) {
 
         <div className="absolute inset-0 flex flex-col items-center justify-end pb-6 sm:pb-8 md:pb-14 px-4 text-center">
           <p className="text-white/90 text-xs sm:text-sm md:text-lg font-medium tracking-wide mb-2 md:mb-3 drop-shadow">
-            FIX360 — 24/7
+            Wrench24 — 24/7
           </p>
           <h1 className="text-2xl sm:text-4xl md:text-6xl font-extrabold text-white tracking-tight drop-shadow-lg mb-3 sm:mb-4 md:mb-6 leading-tight">
             Hinauspalvelu Helsinki

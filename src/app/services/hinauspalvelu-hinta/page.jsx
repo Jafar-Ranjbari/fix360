@@ -11,7 +11,7 @@ export const metadata = {
     'Hinauspalvelu hinta',
     'hinaus hinnasto',
     'mitä hinaus maksaa',
-    'FIX360',
+    'Wrench24',
   ],
   alternates: { canonical: `${SITE.url}${page.href}` },
   openGraph: {

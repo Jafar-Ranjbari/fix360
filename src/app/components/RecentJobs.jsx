@@ -82,7 +82,7 @@ export default function RecentJobs({ city = SITE.primaryCity }) {
             </h2>
           </div>
           <p className="text-sm md:text-base text-slate-700 leading-relaxed max-w-4xl">
-            FIX360 — hinauspalvelu Helsinki 24/7. Esimerkkejä onnistuneista tehtävistä
+            Wrench24 — hinauspalvelu Helsinki 24/7. Esimerkkejä onnistuneista tehtävistä
             kaupunginosissa ja pääkaupunkiseudulla.
           </p>
         </div>
@@ -135,7 +135,7 @@ export default function RecentJobs({ city = SITE.primaryCity }) {
         </div>
 
         <div className="mt-8 pt-6 border-t border-slate-200 text-sm text-slate-600">
-          Osoite: {SITE.address} · www.fix360.com
+          Osoite: {SITE.address} · www.wrench24.com
         </div>
       </div>
     </section>

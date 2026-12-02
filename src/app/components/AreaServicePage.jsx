@@ -17,7 +17,7 @@ export default function AreaServicePage({ area }) {
       <section className="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white">
         <div className="max-w-5xl mx-auto px-4 py-12 md:py-16">
           <p className="text-amber-400 text-sm font-semibold mb-2">
-            FIX360 · Hinauspalvelu Helsinki
+            Wrench24 · Hinauspalvelu Helsinki
           </p>
           <h1 className="text-3xl md:text-5xl font-extrabold leading-tight mb-4">
             {area.h1}
@@ -44,7 +44,7 @@ export default function AreaServicePage({ area }) {
       <article className="max-w-5xl mx-auto px-4 py-10 space-y-10">
         <section>
           <h2 className="text-2xl font-bold text-slate-900 mb-3">
-            {area.keyword} — FIX360
+            {area.keyword} — Wrench24
           </h2>
           <p className="text-slate-700 leading-8">{area.intro}</p>
         </section>

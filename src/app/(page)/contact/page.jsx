@@ -3,13 +3,13 @@ import { SITE } from "../../lib/site";
 import { seoPages } from "../../data/seoPages";
 
 export const metadata = {
-  title: "Yhteystiedot FIX360 | Hinauspalvelu Helsinki",
-  description: `Hinauspalvelu Helsinki — yhteystiedot. Osoite: ${SITE.address}. www.fix360.com`,
+  title: "Yhteystiedot Wrench24 | Hinauspalvelu Helsinki",
+  description: `Hinauspalvelu Helsinki — yhteystiedot. Osoite: ${SITE.address}. www.wrench24.com`,
   alternates: {
     canonical: `${SITE.url}/contact`,
   },
   openGraph: {
-    title: `Yhteystiedot FIX360 | ${SITE.address}`,
+    title: `Yhteystiedot Wrench24 | ${SITE.address}`,
     description: "Hinauspalvelu Helsinki 24/7",
     url: `${SITE.url}/contact`,
     locale: SITE.locale,
@@ -36,7 +36,7 @@ export default function ContactUs() {
           Osoite: <span className="text-green-700">{SITE.address}</span>
         </p>
         <p className="text-gray-700">Sähköposti: {SITE.email}</p>
-        <p className="text-gray-700">www.fix360.com</p>
+        <p className="text-gray-700">www.wrench24.com</p>
       </div>
 
       <ul className="mb-8 space-y-2 text-gray-700">

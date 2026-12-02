@@ -51,7 +51,7 @@ export default function EmergencyChecklist({ city = SITE.primaryCity }) {
     },
     {
       id: 5,
-      title: `Ota yhteyttä FIX360:een`,
+      title: `Ota yhteyttä Wrench24:een`,
       description: `Ilmoita sijaintisi ${city}ssa — lähetämme apua paikalle.`,
       image: "/images/emergency/call.webp",
       icon: MapPin,
@@ -127,7 +127,7 @@ export default function EmergencyChecklist({ city = SITE.primaryCity }) {
         <ShieldCheck className="h-8 w-8 text-amber-600 flex-shrink-0" />
         <p className="text-sm text-slate-700 leading-relaxed flex-1">
           <span className="font-bold text-amber-700">Tärkeää:</span> Älä jätä
-          autoa vartioimatta ennen kuin apu on paikalla. FIX360 saapuu
+          autoa vartioimatta ennen kuin apu on paikalla. Wrench24 saapuu
           kalustolla <span className="font-bold">{city}</span>n alueelle mahdollisimman nopeasti.
         </p>
       </div>

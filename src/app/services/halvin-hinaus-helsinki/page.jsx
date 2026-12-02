@@ -11,7 +11,7 @@ export const metadata = {
     'Halvin hinaus Helsinki',
     'edullinen hinaus Helsinki',
     'hinaus hintavertailu',
-    'FIX360',
+    'Wrench24',
   ],
   alternates: { canonical: `${SITE.url}${page.href}` },
   openGraph: {

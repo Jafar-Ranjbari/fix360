@@ -15,12 +15,12 @@ export const metadata = {
   metadataBase: new URL(SITE.url),
 
   title: {
-    default: "Hinauspalvelu Helsinki | FIX360",
+    default: "Hinauspalvelu Helsinki | Wrench24",
     template: "%s | Hinauspalvelu Helsinki",
   },
 
   description:
-    "Hinauspalvelu Helsinki — FIX360. Nopea hinaus 24/7 Helsingissä, Espoossa ja Vantaalla. Katso myös hinta ja auton hinauspalvelu.",
+    "Hinauspalvelu Helsinki — Wrench24. Nopea hinaus 24/7 Helsingissä, Espoossa ja Vantaalla. Katso myös hinta ja auton hinauspalvelu.",
 
   keywords: [
     "Hinauspalvelu Helsinki",
@@ -28,7 +28,7 @@ export const metadata = {
     "Auton hinauspalvelu Helsinki",
     "Halvin hinaus Helsinki",
     "Hinauspalvelu hinta",
-    "FIX360",
+    "Wrench24",
     "hinaus 24/7 Helsinki",
   ],
   robots: {
@@ -49,7 +49,7 @@ export const metadata = {
     siteName: SITE.name,
     locale: SITE.locale,
     type: "website",
-    images: [{ url: '/logo.webp', width: 512, height: 512, alt: 'FIX360' }],
+    images: [{ url: '/logo.webp', width: 512, height: 512, alt: 'Wrench24' }],
   },
 };
 

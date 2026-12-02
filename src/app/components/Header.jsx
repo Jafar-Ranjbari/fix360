@@ -7,14 +7,14 @@ export default function Header() {
         <a
           href={`tel:${SITE.phone}`}
           className="text-xl md:text-2xl font-bold hover:text-red-500 transition-colors"
-          title="Soita FIX360"
-          aria-label="FIX360-puhelinnumero"
+          title="Soita Wrench24"
+          aria-label="Wrench24-puhelinnumero"
         >
           {SITE.phoneDisplay}
         </a>
 
         <p className="text-sm md:text-base text-center font-medium flex-1">
-          FIX360 — 24/7 tiepalvelu Suomessa
+          Wrench24 — 24/7 tiepalvelu Suomessa
         </p>
       </div>
     </header>

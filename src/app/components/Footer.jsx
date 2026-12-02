@@ -17,7 +17,7 @@ export default function Footer() {
             <Link href="/" className="inline-flex items-center gap-2 mb-4 hover:opacity-90 transition-opacity max-w-full">
               <Image
                 src="/logo.webp"
-                alt="FIX360"
+                alt="Wrench24"
                 width={48}
                 height={48}
                 className="h-10 w-10 sm:h-12 sm:w-12 object-contain shrink-0"
@@ -91,7 +91,7 @@ export default function Footer() {
                   {SITE.email}
                 </a>
               </li>
-              <li className="text-gray-400">www.fix360.com</li>
+              <li className="text-gray-400">www.wrench24.com</li>
             </ul>
           </div>
         </div>
@@ -99,7 +99,7 @@ export default function Footer() {
         <div className="border-t border-gray-800 pt-6">
           <div className="flex flex-col md:flex-row justify-between items-center text-sm text-gray-500">
             <p>
-              © {currentYear} {SITE.name}. Kaikki oikeudet pidätetään. www.fix360.com
+              © {currentYear} {SITE.name}. Kaikki oikeudet pidätetään. www.wrench24.com
             </p>
             <div className="flex gap-4 mt-4 md:mt-0">
               <Link href="/about" className="hover:text-yellow-500 transition-colors">

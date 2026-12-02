@@ -23,7 +23,7 @@ const CommonSituations = ({
       {
         icon: CarFront,
         title: `Auton kuljetus kolarin jälkeen ${cityName}ssa`,
-        description: `Kolarin jälkeen auto ei välttämättä liiku. FIX360 kuljettaa auton turvallisesti korjaamolle ilman lisävahinkoja.`,
+        description: `Kolarin jälkeen auto ei välttämättä liiku. Wrench24 kuljettaa auton turvallisesti korjaamolle ilman lisävahinkoja.`,
       },
       {
         icon: MoonStar,

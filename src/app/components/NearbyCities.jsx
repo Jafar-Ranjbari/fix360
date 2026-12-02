@@ -9,7 +9,7 @@ const citiesData = finlandRegions.flatMap((region) =>
     name,
     url: `/#alueet`,
     image: "/images/fix360-hero-banner.webp",
-    description: `FIX360 — ${region.name}`,
+    description: `Wrench24 — ${region.name}`,
     region: region.name,
   }))
 ).slice(0, 12);
@@ -18,7 +18,7 @@ export default function NearbyCities() {
   return (
     <section
       dir="ltr"
-      aria-label="Kaupungit joissa FIX360 toimii"
+      aria-label="Kaupungit joissa Wrench24 toimii"
       className="w-full px-3 sm:px-4 lg:px-6 py-8 md:py-12"
       id="alueet"
     >
@@ -35,7 +35,7 @@ export default function NearbyCities() {
                   Kaupungit ja maakunnat
                 </h2>
                 <p className="mt-2 text-sm leading-7 text-slate-600">
-                  FIX360 palvelee {SITE.primaryCity}ssa ({SITE.address}), Pohjanmaalla
+                  Wrench24 palvelee {SITE.primaryCity}ssa ({SITE.address}), Pohjanmaalla
                   ja tärkeimmissä kaupungeissa ympäri Suomea.
                 </p>
               </div>

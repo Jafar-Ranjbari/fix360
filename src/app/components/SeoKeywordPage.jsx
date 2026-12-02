@@ -17,7 +17,7 @@ export default function SeoKeywordPage({ page }) {
       <section className="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white">
         <div className="max-w-5xl mx-auto px-3 sm:px-4 py-8 sm:py-12 md:py-16">
           <p className="text-amber-400 text-sm font-semibold mb-2">
-            FIX360 · {SITE.primaryCity}
+            Wrench24 · {SITE.primaryCity}
           </p>
           <h1 className="text-2xl sm:text-3xl md:text-5xl font-extrabold leading-tight mb-4">
             {page.h1}
@@ -27,7 +27,7 @@ export default function SeoKeywordPage({ page }) {
           </p>
           <div className="mt-6 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm">
             <MapPin className="h-4 w-4 text-amber-400" />
-            {SITE.address} · www.fix360.com
+            {SITE.address} · www.wrench24.com
           </div>
         </div>
       </section>
@@ -35,10 +35,10 @@ export default function SeoKeywordPage({ page }) {
       <article className="max-w-5xl mx-auto px-4 py-10 space-y-10">
         <section>
           <h2 className="text-2xl font-bold text-slate-900 mb-3">
-            {page.keyword} — FIX360
+            {page.keyword} — Wrench24
           </h2>
           <p className="text-slate-700 leading-8">
-            Etsitkö palvelua <strong>{page.keyword}</strong>? FIX360 tarjoaa
+            Etsitkö palvelua <strong>{page.keyword}</strong>? Wrench24 tarjoaa
             ammattimaista hinauspalvelua Helsingissä ympäri vuorokauden.
             Palvelemme kaupunginosissa Kampista Vuosaareen.
           </p>

@@ -47,14 +47,14 @@ export default function ProcessTimeline({
       {
         step: 1,
         icon: PhoneCall,
-        title: "Ota yhteyttä FIX360:een",
+        title: "Ota yhteyttä Wrench24:een",
         description: `Ilmoita sijaintisi ja tilanteesi — vastaanotamme pyynnön ja tarvittavat tiedot.`,
       },
       {
         step: 2,
         icon: MapPin,
         title: "Lähetämme apua paikalle",
-        description: `Lähin FIX360-tiimi lähtee sijaintiisi mahdollisimman nopeasti.`,
+        description: `Lähin Wrench24-tiimi lähtee sijaintiisi mahdollisimman nopeasti.`,
       },
       {
         step: 3,

@@ -17,7 +17,7 @@ export default function FloatingCallButton() {
         active:scale-90
         animate-bounce
       "
-      aria-label="Soita FIX360"
+      aria-label="Soita Wrench24"
     >
       <span className="absolute inline-flex h-full w-full rounded-full bg-green-400 opacity-75 animate-ping"></span>
       <FaPhoneAlt className="relative text-2xl sm:text-3xl" />

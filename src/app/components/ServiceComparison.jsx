@@ -82,7 +82,7 @@ export default function ServiceComparison({ city = SITE.primaryCity }) {
               Valitse oikea palvelu — {city}
             </h2>
             <p className="text-sm text-slate-600 mt-1 leading-relaxed">
-              Vertaa yleisiä tilanteita ja löydä sopivin FIX360-palvelu.
+              Vertaa yleisiä tilanteita ja löydä sopivin Wrench24-palvelu.
             </p>
           </div>
         </div>
@@ -183,7 +183,7 @@ export default function ServiceComparison({ city = SITE.primaryCity }) {
           </span>
           <span className="flex items-center gap-1.5 bg-amber-50 px-2 py-1 rounded-full">
             <ShieldAlert className="h-4 w-4 text-amber-600" />
-            <span className="text-amber-700 font-bold">FIX360 {city}</span>
+            <span className="text-amber-700 font-bold">Wrench24 {city}</span>
           </span>
         </div>
 

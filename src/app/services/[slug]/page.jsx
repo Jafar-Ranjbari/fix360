@@ -24,7 +24,7 @@ export function generateMetadata({ params }) {
       area.keyword,
       `Hinauspalvelu ${area.name}`,
       'Hinauspalvelu Helsinki',
-      'FIX360',
+      'Wrench24',
     ],
     alternates: { canonical: `${SITE.url}${areaHref(area.slug)}` },
     openGraph: {

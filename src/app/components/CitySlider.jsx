@@ -17,7 +17,7 @@ function CityCard({ name, url, image, description }) {
         <div className="relative h-14 w-14 sm:h-20 sm:w-20 overflow-hidden rounded-full border-4 border-amber-200 transition-all duration-300 group-hover:border-amber-500">
           <Image
             src={image}
-            alt={`FIX360 ${name}`}
+            alt={`Wrench24 ${name}`}
             fill
             sizes="(max-width:640px) 56px, 80px"
             className="object-cover transition-transform duration-500 group-hover:scale-110"
@@ -30,7 +30,7 @@ function CityCard({ name, url, image, description }) {
       </h3>
 
       <p className="hidden sm:block mt-2 flex-1 text-center text-sm leading-6 text-slate-500">
-        {description || `FIX360-palvelu – ${name}`}
+        {description || `Wrench24-palvelu – ${name}`}
       </p>
 
       <div className="mt-3 flex justify-center">

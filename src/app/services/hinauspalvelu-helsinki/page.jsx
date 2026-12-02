@@ -11,7 +11,7 @@ export const metadata = {
     'Hinauspalvelu Helsinki',
     'hinaus Helsinki',
     'tiepalvelu Helsinki',
-    'FIX360',
+    'Wrench24',
     'hinaus 24/7 Helsinki',
   ],
   alternates: { canonical: `${SITE.url}${page.href}` },

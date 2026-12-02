@@ -1,13 +1,26 @@
-// Central brand & locale — FIX360 Helsinki
+// Central brand & locale — Wrench24 Helsinki
+// Canonical production host: https://www.wrench24.com
+const DEFAULT_URL = 'https://www.wrench24.com';
+
+function resolveSiteUrl() {
+  const fromEnv = (process.env.NEXT_PUBLIC_BASE_URL || '').trim().replace(/\/$/, '');
+  if (!fromEnv) return DEFAULT_URL;
+  // Ignore stale env pointing at the old fix360 domain.
+  const host = fromEnv.replace(/^https?:\/\//, '').split('/')[0];
+  if (/fix360\.com$/i.test(host)) return DEFAULT_URL;
+  return fromEnv;
+}
+
 export const SITE = {
-  name: 'FIX360',
-  legalName: 'FIX360 Oy',
+  name: 'Wrench24',
+  legalName: 'Wrench24 Oy',
   siteTitle: 'Hinauspalvelu Helsinki',
   tagline: 'Hinauspalvelu Helsinki 24/7',
   phone: '',
   phoneDisplay: '',
-  email: 'info@fix360.com',
-  url: (process.env.NEXT_PUBLIC_BASE_URL || 'https://www.fix360.com').replace(/\/$/, ''),
+  email: 'info@wrench24.com',
+  url: resolveSiteUrl(),
+  host: 'www.wrench24.com',
   locale: 'fi_FI',
   lang: 'fi',
   dir: 'ltr',

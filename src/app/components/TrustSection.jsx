@@ -8,7 +8,7 @@ import { SITE } from '../lib/site';
 
 export default function TrustSection({
   city = SITE.primaryCity,
-  serviceName = 'FIX360',
+  serviceName = 'Wrench24',
 }) {
   const credentials = [
     {

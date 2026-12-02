@@ -67,7 +67,7 @@ export default function BeforeAfter({ city = SITE.primaryCity }) {
         </div>
         <div className="min-w-0">
           <h2 className="text-lg sm:text-2xl md:text-3xl font-bold text-slate-900 leading-snug">
-            Ennen ja jälkeen — FIX360 {city}ssa
+            Ennen ja jälkeen — Wrench24 {city}ssa
           </h2>
           <p className="text-xs sm:text-sm md:text-base text-slate-600 mt-1 leading-relaxed max-w-2xl">
             Kuljetus- ja korjaustyöt dokumentoidaan turvallisuusstandardien mukaisesti.
@@ -115,7 +115,7 @@ export default function BeforeAfter({ city = SITE.primaryCity }) {
         <ShieldCheck className="h-7 w-7 sm:h-8 sm:w-8 text-amber-600 flex-shrink-0" />
         <p className="text-xs sm:text-sm text-slate-700 leading-relaxed min-w-0">
           <span className="font-bold text-amber-700">Laatutakuu:</span> Palvelumme
-          tehdään vastuullisesti. FIX360 <span className="font-bold">{city}</span>ssa
+          tehdään vastuullisesti. Wrench24 <span className="font-bold">{city}</span>ssa
           on valmiina ammattikalustolla.
         </p>
       </div>

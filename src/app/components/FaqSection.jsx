@@ -5,7 +5,7 @@ import { SITE } from "../lib/site";
 export default function FaqSection({
   faqItems = [],
   cityName = SITE.primaryCity,
-  serviceName = "FIX360",
+  serviceName = "Wrench24",
   siteName = SITE.name,
 }) {
   const formatText = (text = "") =>

@@ -25,7 +25,7 @@ export default function Navbar() {
             <Link href="/" className="flex items-center gap-2 hover:opacity-90 transition-opacity">
               <Image
                 src="/logo.webp"
-                alt="FIX360"
+                alt="Wrench24"
                 width={44}
                 height={44}
                 className="h-10 w-10 object-contain"

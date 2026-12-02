@@ -7,18 +7,18 @@ const ContentIndex = () => {
     <article className="max-w-5xl mx-auto px-3 sm:px-4 py-8 sm:py-10 space-y-10 sm:space-y-14" dir="ltr">
       <header className="bg-gradient-to-r from-blue-700 to-blue-600 text-white rounded-2xl sm:rounded-3xl p-5 sm:p-6 md:p-10">
         <h2 className="text-xl sm:text-2xl md:text-4xl font-extrabold leading-snug">
-          Hinauspalvelu Helsinki | FIX360 24/7
+          Hinauspalvelu Helsinki | Wrench24 24/7
         </h2>
 
         <p className="mt-4 text-blue-100 leading-8 text-base md:text-lg">
-          FIX360 palvelee Helsingin keskeisissä kaupunginosissa — keskustasta
+          Wrench24 palvelee Helsingin keskeisissä kaupunginosissa — keskustasta
           Vuosaareen. Nopea hinaus, lavakuljetus ja selkeä hinnoittelu.
         </p>
 
         <div className="mt-6 flex flex-wrap gap-3 text-sm">
           <span className="bg-white/20 px-4 py-2 rounded-full">Hinauspalvelu Helsinki</span>
           <span className="bg-white/20 px-4 py-2 rounded-full">24/7</span>
-          <span className="bg-white/20 px-4 py-2 rounded-full">www.fix360.com</span>
+          <span className="bg-white/20 px-4 py-2 rounded-full">www.wrench24.com</span>
         </div>
       </header>
 
