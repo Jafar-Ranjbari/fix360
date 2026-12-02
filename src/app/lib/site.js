@@ -1,4 +1,17 @@
-// Central brand & locale — FIX360 Helsinki (live domain: wrench24.com)
+// Central brand & locale — FIX360 Helsinki
+// Production canonical host is wrench24.com (fix360.com SSL is down).
+const DEFAULT_URL = 'https://www.wrench24.com';
+
+function resolveSiteUrl() {
+  const fromEnv = (process.env.NEXT_PUBLIC_BASE_URL || '').trim().replace(/\/$/, '');
+  if (!fromEnv) return DEFAULT_URL;
+  // Ignore stale env pointing at the old/broken fix360 domain.
+  if (/fix360\.com$/i.test(fromEnv.replace(/^https?:\/\//, '').split('/')[0])) {
+    return DEFAULT_URL;
+  }
+  return fromEnv;
+}
+
 export const SITE = {
   name: 'FIX360',
   legalName: 'FIX360 Oy',
@@ -7,7 +20,7 @@ export const SITE = {
   phone: '',
   phoneDisplay: '',
   email: 'info@fix360.com',
-  url: (process.env.NEXT_PUBLIC_BASE_URL || 'https://www.wrench24.com').replace(/\/$/, ''),
+  url: resolveSiteUrl(),
   locale: 'fi_FI',
   lang: 'fi',
   dir: 'ltr',
