@@ -6,7 +6,7 @@ const BUSINESS = {
   name: SITE.name,
   phone: SITE.phone,
   url: BASE_URL,
-  logo: `${BASE_URL}/logo.png`,
+  logo: `${BASE_URL}/logo.webp`,
   addressLocality: SITE.primaryCity,
   addressRegion: SITE.primaryRegion,
   addressCountry: SITE.country,

@@ -49,7 +49,7 @@ export const metadata = {
     siteName: SITE.name,
     locale: SITE.locale,
     type: "website",
-    images: [{ url: '/logo.png', width: 512, height: 512, alt: 'FIX360' }],
+    images: [{ url: '/logo.webp', width: 512, height: 512, alt: 'FIX360' }],
   },
 };
 

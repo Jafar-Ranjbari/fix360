@@ -16,7 +16,7 @@ export default function Footer() {
           <div>
             <Link href="/" className="inline-flex items-center gap-2 mb-4 hover:opacity-90 transition-opacity">
               <Image
-                src="/logo.png"
+                src="/logo.webp"
                 alt="FIX360"
                 width={48}
                 height={48}

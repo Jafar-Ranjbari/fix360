@@ -28,8 +28,8 @@ const service = {
   name: 'Hinauspalvelu Helsinki',
   slug: 'hinauspalvelu-helsinki',
   title: 'Hinauspalvelu Helsinki | FIX360',
-  heroImg: '/images/fix360-hero-banner.jpg',
-  ogImg: '/images/fix360-hero-banner.jpg',
+  heroImg: '/images/fix360-hero-banner.webp',
+  ogImg: '/images/fix360-hero-banner.webp',
   offers: [
     'Hinauspalvelu Helsinki',
     'Auton hinauspalvelu Helsinki',
@@ -101,16 +101,16 @@ export default function HomePage() {
             <h2 className="text-xl md:text-3xl font-bold text-center mb-8">
               SEO-palvelusivut
             </h2>
-            <div className="grid sm:grid-cols-2 lg:grid-cols-3 gap-4 mb-4">
+            <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-3 gap-3 sm:gap-4 mb-4">
               {seoPages.map((p) => (
                 <Link
                   key={p.slug}
                   href={p.href}
-                  className="rounded-2xl border border-slate-200 bg-slate-50 p-5 hover:border-amber-400 hover:shadow-md transition"
+                  className="rounded-2xl border border-slate-200 bg-slate-50 p-4 sm:p-5 hover:border-amber-400 hover:shadow-md transition min-h-[44px]"
                 >
                   <span className="text-2xl">{p.icon}</span>
-                  <h3 className="font-bold text-slate-900 mt-2">{p.keyword}</h3>
-                  <p className="text-xs text-slate-500 mt-1">Prioriteetti {p.priority} · {p.goal}</p>
+                  <h3 className="font-bold text-slate-900 mt-2 text-sm sm:text-base leading-snug">{p.keyword}</h3>
+                  <p className="text-[11px] sm:text-xs text-slate-500 mt-1">Prioriteetti {p.priority} · {p.goal}</p>
                 </Link>
               ))}
             </div>
@@ -125,14 +125,14 @@ export default function HomePage() {
             <p className="text-center text-slate-600 mb-8 text-sm">
               Hinauspalvelu näissä kaupunginosissa
             </p>
-            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-3 mb-8">
+            <div className="grid grid-cols-2 sm:grid-cols-3 lg:grid-cols-5 gap-2.5 sm:gap-3 mb-8">
               {areaPages.map((area) => (
                 <Link
                   key={area.slug}
                   href={areaHref(area.slug)}
-                  className="rounded-2xl border border-slate-100 bg-white p-4 text-center shadow-sm hover:border-amber-400 hover:shadow-md transition"
+                  className="rounded-2xl border border-slate-100 bg-white p-3 sm:p-4 text-center shadow-sm hover:border-amber-400 hover:shadow-md transition min-h-[44px] flex flex-col items-center justify-center"
                 >
-                  <h3 className="font-bold text-slate-900 text-sm md:text-base">{area.name}</h3>
+                  <h3 className="font-bold text-slate-900 text-xs sm:text-sm md:text-base leading-snug">{area.name}</h3>
                   <p className="text-[10px] text-slate-500 mt-1">Katso tiedot →</p>
                 </Link>
               ))}

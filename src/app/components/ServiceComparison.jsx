@@ -2,6 +2,25 @@ import React from 'react';
 import { HelpCircle, Check, X, ShieldAlert, Wrench, Truck, Car } from 'lucide-react';
 import { SITE } from '../lib/site';
 
+function CellContent({ cell }) {
+  return (
+    <div className="flex items-start gap-1.5">
+      {cell.danger ? (
+        <X className="h-4 w-4 text-rose-500 flex-shrink-0 mt-0.5" />
+      ) : (
+        <Check className="h-4 w-4 text-emerald-600 flex-shrink-0 mt-0.5" />
+      )}
+      <span
+        className={`${cell.highlight ? 'font-bold text-amber-700' : 'text-slate-600'} ${
+          cell.danger ? 'text-rose-600 line-through' : ''
+        }`}
+      >
+        {cell.text}
+      </span>
+    </div>
+  );
+}
+
 export default function ServiceComparison({ city = SITE.primaryCity }) {
   const comparisonData = [
     {
@@ -42,31 +61,66 @@ export default function ServiceComparison({ city = SITE.primaryCity }) {
     },
   ];
 
+  const optionMeta = [
+    { key: 'mechanic', label: 'Mobiilikorjaus', Icon: Wrench, accent: 'bg-amber-50 border-amber-100' },
+    { key: 'towTruck', label: 'Hinaus', Icon: Truck, accent: 'bg-slate-50 border-slate-100' },
+    { key: 'carrier', label: 'Lavakuljetus', Icon: Car, accent: 'bg-slate-50 border-slate-100' },
+  ];
+
   return (
     <section
       className="w-full max-w-6xl mx-auto px-4 py-8 md:py-12 text-left"
       dir="ltr"
       aria-label={`Palveluiden vertailu ${city}`}
     >
-      <div className="bg-white border border-slate-200 rounded-3xl p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow duration-300">
+      <div className="bg-white border border-slate-200 rounded-3xl p-4 sm:p-6 md:p-8 shadow-sm hover:shadow-md transition-shadow duration-300">
         <div className="space-y-3">
-          <div className="flex items-center gap-2 border-l-4 border-amber-500 pl-3">
-            <div className="bg-amber-100 p-2 rounded-xl">
-              <HelpCircle className="h-6 w-6 text-amber-600" />
+          <div className="flex items-start gap-2 border-l-4 border-amber-500 pl-3">
+            <div className="bg-amber-100 p-2 rounded-xl shrink-0">
+              <HelpCircle className="h-5 w-5 md:h-6 md:w-6 text-amber-600" />
             </div>
             <div>
-              <h2 className="text-xl md:text-2xl font-bold text-slate-900">
+              <h2 className="text-lg sm:text-xl md:text-2xl font-bold text-slate-900 leading-snug">
                 Valitse oikea palvelu ongelmasi mukaan — {city}
               </h2>
-              <p className="text-sm md:text-base text-slate-600 mt-1 leading-relaxed">
+              <p className="text-xs sm:text-sm md:text-base text-slate-600 mt-1 leading-relaxed">
                 Vertaa yleisiä tilanteita ja löydä sopivin FIX360-palvelu:
               </p>
             </div>
           </div>
         </div>
 
-        <div className="mt-6 overflow-x-auto -mx-6 px-6">
-          <table className="w-full text-sm border-collapse min-w-[700px]">
+        {/* Mobile: stacked cards */}
+        <div className="mt-5 space-y-3 md:hidden">
+          {comparisonData.map((row, index) => (
+            <article
+              key={index}
+              className="rounded-2xl border border-slate-200 bg-slate-50/60 p-3.5"
+            >
+              <h3 className="text-sm font-bold text-slate-900 mb-3 leading-snug">
+                {row.problem}
+              </h3>
+              <ul className="space-y-2">
+                {optionMeta.map(({ key, label, Icon, accent }) => (
+                  <li
+                    key={key}
+                    className={`rounded-xl border px-3 py-2.5 text-xs leading-5 ${accent}`}
+                  >
+                    <div className="flex items-center gap-1.5 font-semibold text-slate-700 mb-1">
+                      <Icon className="h-3.5 w-3.5 shrink-0" />
+                      {label}
+                    </div>
+                    <CellContent cell={row[key]} />
+                  </li>
+                ))}
+              </ul>
+            </article>
+          ))}
+        </div>
+
+        {/* Desktop: table */}
+        <div className="mt-6 hidden md:block overflow-x-auto">
+          <table className="w-full text-sm border-collapse min-w-[640px]">
             <thead>
               <tr className="border-b-2 border-slate-200">
                 <th className="py-4 px-4 text-left font-extrabold text-slate-900 w-[240px] text-sm">
@@ -95,26 +149,15 @@ export default function ServiceComparison({ city = SITE.primaryCity }) {
             <tbody className="divide-y divide-slate-100">
               {comparisonData.map((row, index) => (
                 <tr key={index} className="hover:bg-slate-50/70 transition-colors">
-                  <td className="py-4 px-4 font-bold text-slate-800 text-xs md:text-sm">
+                  <td className="py-4 px-4 font-bold text-slate-800 text-sm">
                     {row.problem}
                   </td>
                   {[row.mechanic, row.towTruck, row.carrier].map((cell, i) => (
                     <td
                       key={i}
-                      className={`py-4 px-4 text-xs md:text-sm ${
-                        i === 0 ? 'bg-amber-500/5' : ''
-                      } ${cell.highlight ? 'font-bold text-amber-700' : 'text-slate-600'} ${
-                        cell.danger ? 'text-rose-600 line-through' : ''
-                      }`}
+                      className={`py-4 px-4 text-sm ${i === 0 ? 'bg-amber-500/5' : ''}`}
                     >
-                      <div className="flex items-center gap-1.5">
-                        {cell.danger ? (
-                          <X className="h-4 w-4 text-rose-500 flex-shrink-0" />
-                        ) : (
-                          <Check className="h-4 w-4 text-emerald-600 flex-shrink-0" />
-                        )}
-                        <span>{cell.text}</span>
-                      </div>
+                      <CellContent cell={cell} />
                     </td>
                   ))}
                 </tr>
@@ -123,7 +166,7 @@ export default function ServiceComparison({ city = SITE.primaryCity }) {
           </table>
         </div>
 
-        <div className="mt-6 flex flex-wrap items-center gap-6 pt-4 border-t border-slate-200 text-xs text-slate-500">
+        <div className="mt-6 flex flex-wrap items-center gap-3 sm:gap-6 pt-4 border-t border-slate-200 text-[11px] sm:text-xs text-slate-500">
           <span className="flex items-center gap-1.5">
             <Check className="h-4 w-4 text-emerald-600" />
             Sopiva vaihtoehto

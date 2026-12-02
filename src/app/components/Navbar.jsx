@@ -24,7 +24,7 @@ export default function Navbar() {
           <div className="flex-shrink-0">
             <Link href="/" className="flex items-center gap-2 hover:opacity-90 transition-opacity">
               <Image
-                src="/logo.png"
+                src="/logo.webp"
                 alt="FIX360"
                 width={44}
                 height={44}

@@ -49,8 +49,8 @@ export default function CityGrid({ citiesData }) {
       <div
         className="
           grid
-          grid-cols-3
-          gap-2
+          grid-cols-2
+          gap-2.5
           sm:grid-cols-3
           sm:gap-4
           md:grid-cols-4

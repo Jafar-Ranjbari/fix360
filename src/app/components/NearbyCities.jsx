@@ -8,7 +8,7 @@ const citiesData = finlandRegions.flatMap((region) =>
   region.cities.slice(0, 2).map((name) => ({
     name,
     url: `/#alueet`,
-    image: "/images/fix360-hero-banner.jpg",
+    image: "/images/fix360-hero-banner.webp",
     description: `FIX360 — ${region.name}`,
     region: region.name,
   }))

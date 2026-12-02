@@ -79,40 +79,40 @@ export default function EmergencyChecklist({ city = SITE.primaryCity }) {
             <AlertTriangle className="h-6 w-6 text-amber-600" />
           </div>
           <div>
-            <h2 className="text-2xl md:text-3xl font-bold text-slate-900">
+            <h2 className="text-lg sm:text-2xl md:text-3xl font-bold text-slate-900 leading-snug">
               Hätätoimet ennen tiepalvelun saapumista {city}ssa
             </h2>
-            <p className="text-sm md:text-base text-slate-600 mt-1 leading-relaxed max-w-2xl">
+            <p className="text-xs sm:text-sm md:text-base text-slate-600 mt-1 leading-relaxed max-w-2xl">
               Nämä turvallisuusohjeet suojaavat sinua, matkustajia ja ehkäisevät lisäonnettomuuksia:
             </p>
           </div>
         </div>
 
-        <div className="flex items-center gap-2 bg-slate-900 text-amber-400 font-bold text-sm px-5 py-3 rounded-2xl shrink-0">
-          <MapPin className="h-5 w-5" />
+        <div className="flex items-center gap-2 bg-slate-900 text-amber-400 font-bold text-xs sm:text-sm px-4 sm:px-5 py-2.5 sm:py-3 rounded-2xl shrink-0 self-start">
+          <MapPin className="h-4 w-4 sm:h-5 sm:w-5" />
           <span>{SITE.address}</span>
         </div>
       </div>
 
-      <div className="grid grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-2 md:grid-cols-3 xl:grid-cols-5 gap-3 sm:gap-4">
         {checklistItems.map((item) => (
           <article
             key={item.id}
-            className={`group border ${colorClasses[item.color]} bg-white rounded-2xl p-5 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 flex flex-col`}
+            className={`group border ${colorClasses[item.color]} bg-white rounded-2xl p-3.5 sm:p-5 transition-all duration-300 hover:shadow-lg hover:-translate-y-1 flex flex-col`}
           >
-            <div className="relative w-full aspect-[16/10] overflow-hidden rounded-xl mb-4">
+            <div className="relative w-full aspect-[16/10] overflow-hidden rounded-xl mb-3 sm:mb-4">
               <Image
                 src={item.image}
                 alt={item.title}
                 fill
-                sizes="(max-width:768px) 50vw, (max-width:1200px) 33vw, 20vw"
+                sizes="(max-width:640px) 100vw, (max-width:1200px) 33vw, 20vw"
                 className="object-cover transition duration-500 group-hover:scale-110"
               />
             </div>
-            <h3 className="text-sm font-bold text-slate-900 leading-relaxed flex-1">
+            <h3 className="text-sm font-bold text-slate-900 leading-snug flex-1">
               {item.title}
             </h3>
-            <p className="text-xs text-slate-600 leading-relaxed">
+            <p className="text-xs text-slate-600 leading-relaxed mt-1">
               {item.description}
             </p>
             <div className="mt-3 flex items-center gap-1.5 text-emerald-600 text-[10px] font-bold">

@@ -66,8 +66,11 @@ export default function SeoKeywordPage({ page }) {
             <h2 className="text-2xl font-bold text-slate-900 mb-4">
               Hinnoittelu — {page.keyword}
             </h2>
-            <div className="overflow-x-auto rounded-2xl border border-slate-200">
-              <table className="w-full text-sm">
+            <p className="md:hidden text-[11px] text-slate-500 mb-2 text-center">
+              ← Pyyhkäise nähdäksesi kaikki sarakkeet →
+            </p>
+            <div className="overflow-x-auto -mx-4 px-4 sm:mx-0 sm:px-0 rounded-2xl border border-slate-200 overscroll-x-contain">
+              <table className="w-full min-w-[420px] text-sm">
                 <thead className="bg-slate-900 text-white">
                   <tr>
                     <th className="text-left px-4 py-3">Palvelu</th>
