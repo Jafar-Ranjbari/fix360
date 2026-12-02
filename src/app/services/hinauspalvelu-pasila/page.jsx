@@ -1,6 +1,6 @@
-import AreaServicePage from '../src/app/components/AreaServicePage';
-import { getAreaBySlug, areaHref } from '../src/app/data/areaPages';
-import { SITE } from '../src/app/lib/site';
+import AreaServicePage from '../../components/AreaServicePage';
+import { getAreaBySlug, areaHref } from '../../data/areaPages';
+import { SITE } from '../../lib/site';
 
 const area = getAreaBySlug('pasila');
 
