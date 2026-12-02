@@ -90,7 +90,7 @@ export default function HomePage() {
               Hinauspalvelu Helsinki — palvelut
             </h2>
             <p className="text-center text-slate-700 mb-6 sm:mb-10 max-w-2xl mx-auto text-sm md:text-base px-1">
-              Priorisoidut hakusanat: hinaus, hinta ja autonkuljetus Helsingissä
+              Priorisoidut hakusanat: hinaus, hinta, tiepalvelu, akkuapu ja autonkuljetus Helsingissä
             </p>
             <ServicesGrid city={SITE.primaryCity} />
           </div>

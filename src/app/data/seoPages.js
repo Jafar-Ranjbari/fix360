@@ -1,10 +1,6 @@
 /**
- * SEO-strategia — Google-ehdotukset (prioriteettijärjestys)
- * 1 Hinauspalvelu Helsinki
- * 2 Hinauspalvelu Helsinki hinta
- * 3 Auton hinauspalvelu Helsinki
- * 4 Halvin hinaus Helsinki
- * 5 Hinauspalvelu hinta
+ * Helsinki SEO-palvelusivut — sama page.jsx-rakenne kaikilla:
+ * services/<slug>/page.jsx → SeoKeywordPage + metadata (kuten hinauspalvelu-helsinki-hinta)
  */
 export const seoPages = [
   {
@@ -67,4 +63,56 @@ export const seoPages = [
     goal: 'Hintojen opas',
     icon: '📋',
   },
+  {
+    priority: 6,
+    slug: 'tiepalvelu-helsinki',
+    keyword: 'Tiepalvelu Helsinki',
+    href: '/services/tiepalvelu-helsinki',
+    title: 'Tiepalvelu Helsinki | Akku, rengas & polttoaine',
+    h1: 'Tiepalvelu Helsinki — apua paikan päällä',
+    description:
+      'Tiepalvelu Helsinki: akkuapu, renkaanvaihto, polttoaineapu ja ovenavaus. Korjaus paikan päällä — hinaus vain jos tarvitaan.',
+    goal: 'Tiepalvelu paikan päällä',
+    icon: '🧰',
+  },
+  {
+    priority: 7,
+    slug: '24h-hinaus-helsinki',
+    keyword: 'Hinaus 24h Helsinki',
+    href: '/services/24h-hinaus-helsinki',
+    title: 'Hinaus 24h Helsinki | Apua myös öisin',
+    h1: 'Hinaus 24h Helsinki — apua vuorokauden ympäri',
+    description:
+      'Hinaus 24h Helsinki: ohjeet yö- ja viikonlopputilauksiin, mitä tietoja tarvitaan ja milloin kannattaa tilata heti.',
+    goal: 'Ympärivuorokautinen hinaus',
+    icon: '🌙',
+  },
+  {
+    priority: 8,
+    slug: 'auton-hinaus-helsinki',
+    keyword: 'Auton hinaus Helsinki',
+    href: '/services/auton-hinaus-helsinki',
+    title: 'Auton hinaus Helsinki | Siirto korjaamolle',
+    h1: 'Auton hinaus Helsinki — rikkinäisen auton siirto',
+    description:
+      'Auton hinaus Helsinki: rikkinäisen tai liikkumattoman auton kuljetus korjaamolle. Vaiheet tilauksesta lastaukseen.',
+    goal: 'Rikkinäisen auton siirto',
+    icon: '🚗',
+  },
+  {
+    priority: 9,
+    slug: 'akkuapu-helsinki',
+    keyword: 'Akkuapu Helsinki',
+    href: '/services/akkuapu-helsinki',
+    title: 'Akkuapu Helsinki | Starttiapu 24/7',
+    h1: 'Akkuapu Helsinki — starttiapu ja akun vaihto',
+    description:
+      'Akkuapu Helsinki: starttiapu, heikon akun arviointi ja akun vaihto paikan päällä. Kun auto ei käynnisty — Wrench24.',
+    goal: 'Starttiapu ja akkujen vaihto',
+    icon: '🔋',
+  },
 ];
+
+export function getSeoPageBySlug(slug) {
+  return seoPages.find((p) => p.slug === slug);
+}

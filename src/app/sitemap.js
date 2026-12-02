@@ -23,17 +23,15 @@ export default function sitemap() {
     entry('/contact', { changeFrequency: 'monthly', priority: 0.7 }),
   ];
 
-  // Helsinki SEO-palvelut
   const seoServiceRoutes = seoPages.map((p) =>
     entry(p.href, {
       changeFrequency: 'weekly',
-      priority: p.priority === 1 ? 1.0 : Math.max(0.85, 1 - p.priority * 0.02),
+      priority: p.priority === 1 ? 1.0 : Math.max(0.8, 1 - p.priority * 0.02),
     })
   );
 
-  // Varmista kaikki Helsinki-palvelupolut (jos jokin puuttuu seoPagesista)
   const seoHrefs = new Set(seoPages.map((p) => p.href));
-  const extraHelsinkiRoutes = HELSINKI_SERVICE_PATHS.filter(
+  const extraServiceRoutes = HELSINKI_SERVICE_PATHS.filter(
     (path) => !seoHrefs.has(path)
   ).map((path) =>
     entry(path, {
@@ -42,7 +40,6 @@ export default function sitemap() {
     })
   );
 
-  // Helsinki-alueet
   const areaRoutes = areaPages.map((a) =>
     entry(areaHref(a.slug), {
       changeFrequency: 'weekly',
@@ -54,11 +51,14 @@ export default function sitemap() {
   for (const route of [
     ...staticRoutes,
     ...seoServiceRoutes,
-    ...extraHelsinkiRoutes,
+    ...extraServiceRoutes,
     ...areaRoutes,
   ]) {
-    // Älä sisällytä Maragheh / Iran -reittejä
-    if (/maragheh|emdad|jeraghil|yedak|saipa|bonab|hashtrood|miyaneh|bostan|tabriz|sarcham/i.test(route.url)) {
+    if (
+      /maragheh|emdad|jeraghil|yedak|saipa|bonab|hashtrood|miyaneh|bostan|tabriz|sarcham/i.test(
+        route.url
+      )
+    ) {
       continue;
     }
     byUrl.set(route.url, route);

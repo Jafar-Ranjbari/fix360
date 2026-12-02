@@ -39,7 +39,7 @@ export default function Footer() {
           <div>
             <h4 className="text-white font-bold text-base mb-4">Palvelut</h4>
             <ul className="space-y-2 text-sm">
-              {seoPages.slice(0, 4).map((p) => (
+              {seoPages.map((p) => (
                 <li key={p.slug}>
                   <Link href={p.href} className="hover:text-yellow-500 transition-colors">
                     {p.keyword}
