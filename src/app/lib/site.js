@@ -1,4 +1,4 @@
-// Central brand & locale — FIX360 Helsinki
+// Central brand & locale — FIX360 Helsinki (live domain: wrench24.com)
 export const SITE = {
   name: 'FIX360',
   legalName: 'FIX360 Oy',
@@ -7,7 +7,7 @@ export const SITE = {
   phone: '',
   phoneDisplay: '',
   email: 'info@fix360.com',
-  url: process.env.NEXT_PUBLIC_BASE_URL || 'https://www.fix360.com',
+  url: (process.env.NEXT_PUBLIC_BASE_URL || 'https://www.wrench24.com').replace(/\/$/, ''),
   locale: 'fi_FI',
   lang: 'fi',
   dir: 'ltr',
