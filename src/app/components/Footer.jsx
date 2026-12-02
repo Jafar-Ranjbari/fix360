@@ -11,19 +11,19 @@ export default function Footer() {
   return (
     <footer className="bg-gray-900 text-gray-300 pt-12 pb-6" dir="ltr">
       <div className="max-w-7xl mx-auto px-4">
-        <div className="grid grid-cols-2 md:grid-cols-5 gap-8 mb-8">
+        <div className="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-5 gap-6 sm:gap-8 mb-8">
 
-          <div>
-            <Link href="/" className="inline-flex items-center gap-2 mb-4 hover:opacity-90 transition-opacity">
+          <div className="sm:col-span-2 lg:col-span-1">
+            <Link href="/" className="inline-flex items-center gap-2 mb-4 hover:opacity-90 transition-opacity max-w-full">
               <Image
                 src="/logo.webp"
                 alt="FIX360"
                 width={48}
                 height={48}
-                className="h-12 w-12 object-contain"
+                className="h-10 w-10 sm:h-12 sm:w-12 object-contain shrink-0"
               />
-              <span className="text-white font-bold text-lg leading-tight">
-                {SITE.siteTitle}
+              <span className="text-white font-bold text-base sm:text-lg leading-tight break-words">
+                {SITE.name}
               </span>
             </Link>
             <p className="text-sm leading-7 text-gray-400">

@@ -4,9 +4,9 @@ import { areaPages, areaHref } from "../data/areaPages";
 
 const ContentIndex = () => {
   return (
-    <article className="max-w-5xl mx-auto px-4 py-10 space-y-14" dir="ltr">
-      <header className="bg-gradient-to-r from-blue-700 to-blue-600 text-white rounded-3xl p-6 md:p-10">
-        <h2 className="text-2xl md:text-4xl font-extrabold">
+    <article className="max-w-5xl mx-auto px-3 sm:px-4 py-8 sm:py-10 space-y-10 sm:space-y-14" dir="ltr">
+      <header className="bg-gradient-to-r from-blue-700 to-blue-600 text-white rounded-2xl sm:rounded-3xl p-5 sm:p-6 md:p-10">
+        <h2 className="text-xl sm:text-2xl md:text-4xl font-extrabold leading-snug">
           Hinauspalvelu Helsinki | FIX360 24/7
         </h2>
 

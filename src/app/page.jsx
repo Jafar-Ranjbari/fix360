@@ -84,12 +84,12 @@ export default function HomePage() {
       <div className="min-h-screen bg-white" dir="ltr">
         <HeroSection city={SITE.primaryCity} />
 
-        <section className="py-4 bg-green-200">
-          <div className="max-w-7xl mx-auto px-4">
-            <h2 className="text-xl md:text-3xl font-bold text-center mb-4">
+        <section className="py-6 sm:py-8 bg-green-200">
+          <div className="max-w-7xl mx-auto px-3 sm:px-4">
+            <h2 className="text-xl sm:text-2xl md:text-3xl font-bold text-center mb-3 sm:mb-4 leading-snug">
               Hinauspalvelu Helsinki — palvelut
             </h2>
-            <p className="text-center text-slate-700 mb-10 max-w-2xl mx-auto text-sm md:text-base">
+            <p className="text-center text-slate-700 mb-6 sm:mb-10 max-w-2xl mx-auto text-sm md:text-base px-1">
               Priorisoidut hakusanat: hinaus, hinta ja autonkuljetus Helsingissä
             </p>
             <ServicesGrid city={SITE.primaryCity} />

@@ -31,8 +31,9 @@ export default function Navbar() {
                 className="h-10 w-10 object-contain"
                 priority
               />
-              <span className="text-base sm:text-lg font-extrabold text-white leading-tight">
-                {SITE.siteTitle}
+              <span className="text-sm sm:text-lg font-extrabold text-white leading-tight truncate max-w-[11rem] sm:max-w-none">
+                <span className="sm:hidden">{SITE.name}</span>
+                <span className="hidden sm:inline">{SITE.siteTitle}</span>
               </span>
             </Link>
           </div>

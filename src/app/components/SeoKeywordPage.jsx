@@ -15,14 +15,14 @@ export default function SeoKeywordPage({ page }) {
   return (
     <div className="min-h-screen bg-white" dir="ltr">
       <section className="bg-gradient-to-br from-slate-900 via-slate-800 to-slate-900 text-white">
-        <div className="max-w-5xl mx-auto px-4 py-12 md:py-16">
+        <div className="max-w-5xl mx-auto px-3 sm:px-4 py-8 sm:py-12 md:py-16">
           <p className="text-amber-400 text-sm font-semibold mb-2">
             FIX360 · {SITE.primaryCity}
           </p>
-          <h1 className="text-3xl md:text-5xl font-extrabold leading-tight mb-4">
+          <h1 className="text-2xl sm:text-3xl md:text-5xl font-extrabold leading-tight mb-4">
             {page.h1}
           </h1>
-          <p className="text-lg text-slate-300 max-w-3xl leading-relaxed">
+          <p className="text-base sm:text-lg text-slate-300 max-w-3xl leading-relaxed">
             {page.description}
           </p>
           <div className="mt-6 inline-flex items-center gap-2 rounded-full bg-white/10 px-4 py-2 text-sm">

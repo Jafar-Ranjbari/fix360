@@ -1,5 +1,5 @@
 /** @type {import('next-sitemap').IConfig} */
 module.exports = {
-  siteUrl: process.env.NEXT_PUBLIC_BASE_URL || 'https://www.wrench24.com',
+  siteUrl: process.env.NEXT_PUBLIC_BASE_URL || 'https://www.fix360.com',
   generateRobotsTxt: false,
 };
